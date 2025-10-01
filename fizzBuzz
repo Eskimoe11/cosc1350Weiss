@@ -1,0 +1,16 @@
+// Loop through numbers 1 to 100
+for (let i = 1; i <= 100; i++) {
+    // Check if the number is divisible by 3
+    if (i % 3 === 0) {
+        console.log("Fizz");
+    }
+    // Check if the number is divisible by 5 (we know it's not divisible by 3
+    // because the 'if' block above would have handled it and skipped this 'else if')
+    else if (i % 5 === 0) {
+        console.log("Buzz");
+    }
+    // If neither condition is met, print the number
+    else {
+        console.log(i);
+    }
+}
